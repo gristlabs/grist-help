@@ -653,7 +653,87 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.AddOrUpdateRecord/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
          <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsPatch/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.CursorPos/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/GristData.RowRecord/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.Record/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.InteractionOptions/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.BulkAddOrUpdateRecordResult/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/GristData.RowRecords/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristView/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.AccessTokenOptions/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.LinkingInfo/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ParseOptions/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristColumn/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.MinimalRecord/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.WidgetColumnMap/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristDocAPI/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsPost/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.TablePost/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsPut/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ParseOptionSchema/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ColumnToMap/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -665,115 +745,7 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.WidgetAPI/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.Record/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ParseOptions/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.AccessTokenResult/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/TableOperations.OpOptions/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.TablePost/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/GristData.RowRecord/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.CursorPos/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/TableOperations.TableOperations/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsListPost/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristDocAPI/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristTable/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.CustomSectionAPI/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.LinkingInfo/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ColumnToMap/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.NewRecord/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.AccessTokenOptions/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/GristData.RowRecords/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.MinimalRecord/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristView/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
          <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ReadyPayload/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.BulkAddOrUpdateRecordResult/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.AddOrUpdateRecord/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.SqlPost/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.WidgetColumnMap/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.FetchSelectedOptions/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristColumn/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsPut/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -781,23 +753,47 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsPost/</loc>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.AccessTokenResult/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.ParseOptionSchema/</loc>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.FetchSelectedOptions/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.InteractionOptions/</loc>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.CustomSectionAPI/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/modules/DocApiTypes/</loc>
+         <loc>https://support.getgrist.com/code/interfaces/TableOperations.OpOptions/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/modules/grist_plugin_api/</loc>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.GristTable/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.RecordsListPost/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/grist_plugin_api.WidgetAPI/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.SqlPost/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/DocApiTypes.NewRecord/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/interfaces/TableOperations.TableOperations/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/modules/TableOperations/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -805,7 +801,11 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://support.getgrist.com/code/modules/TableOperations/</loc>
+         <loc>https://support.getgrist.com/code/modules/grist_plugin_api/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/code/modules/DocApiTypes/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -834,6 +834,10 @@
     </url>
     <url>
          <loc>https://support.getgrist.com/install/integrations/zapier/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://support.getgrist.com/newsletters/2026-11/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
