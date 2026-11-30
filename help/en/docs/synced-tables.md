@@ -44,7 +44,7 @@ Updates to synced tables happen on their own whenever the source document change
 !!! note
     Synced tables read the source document with the access of the user who set it up.
     If they lose access to the source document or your current document, 
-    the sync will be unable to run and marked as 'Stopped'.
+    the sync will be unable to run and will be marked as 'Stopped'.
 
 ## Allowing syncing from a table
 
@@ -88,9 +88,11 @@ Open the Raw data page and click 'Sync tables…' above the list of tables. Then
    counts.
 3. Click 'Sync tables'.
 
-*![synced-tables-select-document](images/synced-tables/synced-tables-select-document.png)*
+<span class="screenshot-large">*![synced-tables-select-document](images/synced-tables/synced-tables-select-document.png)*</span>
+{: .screenshot-half }
 
-*![synced-tables-select-tables](images/synced-tables/synced-tables-select-tables.png)*
+<span class="screenshot-large">*![synced-tables-select-tables](images/synced-tables/synced-tables-select-tables.png)*</span>
+{: .screenshot-half }
 
 This will prepare the first sync, and the new tables will appear in your current document after a short delay. 
 For larger tables, this may take some additional time.
@@ -129,7 +131,9 @@ Disconnecting a synced table turns it back into a normal table, similar to
 open the Raw data page, click the three-dot menu next to the table, and select 'Disconnect…'. 
 Only owners of the current document can disconnect.
 
-*![synced-tables-disconnect](images/synced-tables/synced-tables-disconnect.png)*
+
+<span class="screenshot-large">*![synced-tables-disconnect](images/synced-tables/synced-tables-disconnect.png)*</span>
+{: .screenshot-half }
 
 Disconnecting applies to all tables that were synced together in one step – the confirmation
 lists them. The tables keep their rows and columns and become editable, but no longer get
