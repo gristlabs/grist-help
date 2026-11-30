@@ -11,6 +11,9 @@ To receive the newsletter, [sign up for Grist](https://docs.getgrist.com/signup)
 
 ----
 
+[November 2026](newsletters/2026-11.md) •
+EU cloud early access, synced tables and Paris meetup.
+
 [October 2026](newsletters/2026-10.md) •
 A new way to build custom widgets.
 
