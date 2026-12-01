@@ -33,13 +33,12 @@ Grist SaaS is available in two regions. _(For dedicated server: see below.)_
   * **getgrist.eu, in the European Union:**
       * **Servers:** Grist servers operate in the Scaleway cloud
         infrastructure, in the European Union.
-      * **Storage:** Scaleway is used for long-term storage, and stores
-        documents in encrypted form. Data is stored in the European
-        Union.
+      * **Storage:** [Scaleway](https://www.scaleway.com/) is used for
+        long-term storage, and stores documents in encrypted form. Data
+        is stored in the European Union.
       * **Other data:** server logs, usage analytics and telemetry are
-        stored in the European Union. Sign-in accounts, payment
-        processing and support conversations are handled in the United
-        States.
+        stored in the EU. Sign-in accounts, payment processing and
+        support conversations are handled in the US.
       * **AI Assistant:** not available in early access.
 
 In both regions:
