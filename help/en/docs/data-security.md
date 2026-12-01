@@ -32,7 +32,7 @@ your behalf:
   * When being operated on, your data will by necessity exist in
     unencrypted form in some of Grist's internal systems, and
     fragments of your data may appear in operational logs, which are
-    kept only as long as needed. Only select key employees have full
+    kept for up to two months. Only select key employees have full
     access to these systems and logs, and policy prohibits them from
     looking inside documents except in the cases and for the purposes
     above.
