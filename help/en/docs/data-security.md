@@ -59,13 +59,15 @@ In both regions:
     (both website and API calls).
   * Authentication is via email and password, with optional
     MFA, or via Google Sign-in. _(For dedicated server: see below.)_
-  * Regular backups of Grist documents are made, and are stored in
+  * Regular [automatic backups](automatic-backups.md) (or snapshots)
+    of Grist documents are made, and are stored in
     encrypted form. Grist retains more frequent snapshots of recent
     changes, and less frequent ones as you go back in time.
   * If you delete a document, it will persist for 30 days in a Trash
     folder under your control. At any time a "Delete forever" option
     can be used to immediately purge a document in this folder. All
-    automatic backups are purged along with the document.
+    of its automatic backups (snapshots) are purged along with the
+    document.
 
 The hosted Grist product has not at this time gone through
 certification or auditing for SOC 2, ISO 27001, or HIPAA.
