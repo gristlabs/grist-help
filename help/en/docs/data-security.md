@@ -15,15 +15,35 @@ Our general privacy policy and terms are at
 <https://www.getgrist.com/privacy> and
 <https://www.getgrist.com/terms>. In addition, here is a summary of
 specific measures that relate to Grist documents that we host on
-your behalf:
+your behalf.
 
-  * Grist servers operate in the Amazon Web Services (AWS) cloud
-    infrastructure, in the United States.
-    _(For dedicated server: see below.)_
-  * [AWS S3](https://aws.amazon.com/s3/) is used for long-term
-    storage, and stores documents in encrypted form. Data is stored in
-    the United States.
-    _(For dedicated server: see below.)_
+Grist SaaS is available in two regions. _(For dedicated server: see below.)_
+
+  * **getgrist.com, in the United States:**
+      * **Servers:** Grist servers operate in the Amazon Web Services
+        (AWS) cloud infrastructure, in the United States.
+      * **Storage:** [AWS S3](https://aws.amazon.com/s3/) is used for
+        long-term storage, and stores documents in encrypted form. Data
+        is stored in the United States.
+      * **AI Assistant:** Grist includes an optional AI-powered
+        [Assistant](assistant.md). Your data is not accessed by any AI
+        system unless the Assistant is actively used on your documents.
+        Details on the Assistant's data use policy can be found
+        [here](assistant.md#data-use-policy).
+  * **getgrist.eu, in the European Union:**
+      * **Servers:** Grist servers operate in the Scaleway cloud
+        infrastructure, in the European Union.
+      * **Storage:** Scaleway is used for long-term storage, and stores
+        documents in encrypted form. Data is stored in the European
+        Union.
+      * **Other data:** server logs, usage analytics and telemetry are
+        stored in the European Union. Sign-in accounts, payment
+        processing and support conversations are handled in the United
+        States.
+      * **AI Assistant:** not available in early access.
+
+In both regions:
+
   * Grist employees never look at and cannot open your documents,
     except if you choose to share a document with customer support
     in order to get help with an issue. Only select key employees can
@@ -47,17 +67,15 @@ your behalf:
     folder under your control. At any time a "Delete forever" option
     can be used to immediately purge a document in this folder. All
     automatic backups are purged along with the document.
-  * Grist includes an optional AI-powered [Assistant](assistant.md).
-    Your data is not accessed by any AI system unless the Assistant is
-    actively used on your documents.
-    Details on the Assistant's data use policy can be found
-    [here](assistant.md#data-use-policy).
 
 The hosted Grist product has not at this time gone through
-certification or auditing for SOC 2, ISO 27001, HIPAA, or GDPR
-compliance. If you need specific documentation, please contact
+certification or auditing for SOC 2, ISO 27001, or HIPAA.
+If you need specific documentation, please contact
 customer support. You can also nudge us to prioritize certification
 over feature development at [this issue](https://github.com/gristlabs/grist-core/issues/47).
+
+For how we handle personal data under the GDPR and similar laws, see
+our [privacy policy](https://www.getgrist.com/privacy).
 
 ### Dedicated Server
 
