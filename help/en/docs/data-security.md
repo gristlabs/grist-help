@@ -123,12 +123,31 @@ considerations to bear in mind:
    read about [the data Grist stores](self-managed.md#what-files-does-grist-store)
    and your options for where to store it.
 
+### Full Grist
+
+The full edition of Grist, enabled with an
+[activation key](self-managed.md#how-do-i-enable-the-full-edition-of-grist),
+provides additional security capabilities for self-hosted installations:
+
+  * Single sign-on with [OIDC](install/oidc.md) or [SAML](install/saml.md).
+  * [Audit log streaming](install/audit-log-overview.md) allows
+    security events to be forwarded to your own monitoring
+    infrastructure.
+  * [Admin controls](admin-controls.md) provide advanced user and site
+    management tools to support access governance requirements.
+  * [OAuth apps](oauth-apps.md) let tools and integrations connect
+    with limited scopes and user-approved resources. Authorization
+    happens on the server you control.
+  * The [MCP server](mcp.md), when enabled, lets AI tools such as
+    Claude or ChatGPT work with your documents, within the access of
+    the user who connects them.
+  * The AI Assistant can be configured to use an AI provider and model
+    of your choice, subject to [API compatibility](install/assistant.md).
+
 ### Enterprise plan
 
-The Enterprise plan provides additional support and security
-capabilities for self-hosted installations:
-
-Services:
+The Enterprise plan is the full edition of Grist together with
+services from Grist Labs:
 
   * Grist Labs engineers are available to advise on security-conscious
     installation and configuration.
@@ -138,13 +157,5 @@ Services:
     patches prior to public disclosure.
   * Direct access to the Grist engineering team is included for support
     and incident response.
-
-Capabilities:
-
-  * [Audit log streaming](install/audit-log-overview.md) allows
-    security events to be forwarded to your own monitoring
-    infrastructure.
-  * [Admin controls](admin-controls.md) provide advanced user and site
-    management tools to support access governance requirements.
-  * The AI Assistant can be configured to use an AI provider and model
-    of your choice, subject to [API compatibility](install/assistant.md).
+  * [Grist Fleet](install/fleet.md) can be enabled, to run several
+    Grist servers as one installation for high availability.
