@@ -49,6 +49,19 @@ the imported table, but will be highlighted due to the type mismatch.
 
 You can always rename tables and columns after an import, as well as convert types.
 
+### Excel formula cells
+
+When importing an XLSX workbook, Grist reads the calculated values stored in
+Excel formula cells, not the formula expressions. Recalculate and save the
+workbook before importing if you need up-to-date values. Changing an input in
+Grist will not recalculate an imported result. To make the calculation dynamic,
+recreate it as a [Grist formula column](formulas.md).
+
+For example, import this [sample inventory workbook](https://spreadsheettoapp.ai/examples/alder-street-coffee-inventory.xlsx).
+In the Inventory table, find SKU `PCK-001`: On Hand is 4, and Suggested Order is 20.
+Change On Hand to 8. The imported Suggested Order value remains 20. To make it
+update automatically, create a Grist formula column.
+
 ## Import from Google Drive
 
 Importing from a Google Drive is as easy as importing from an Excel file or a 
