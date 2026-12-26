@@ -243,17 +243,20 @@ or use the `mapColumnNames` helper function to do it for you.
 <script>
 grist.ready({columns: ['Link', 'Title'], requiredAccess: 'read table'});
 grist.onRecord(function (record, mappings) {
-  const mapped = grist.mapColumnNames(record);
-  // First check if all columns were mapped.
-  if (mapped) {
-    document.getElementById('image').src = mapped.Link;
-    document.getElementById('title').innerText = mapped.Title;
-    console.log(`Using ${mappings.Link} and ${mappings.Title} columns`);
-  } else {
-    // Helper returned a null value. It means that not all
-    // required columns were mapped.
-    console.error("Please map all columns");
+  const image = document.getElementById('image');
+  const title = document.getElementById('title');
+  if (!record || !mappings?.Link || !mappings.Title) {
+    image.removeAttribute('src');
+    title.textContent = 'Choose columns for Link and Title.';
+    return;
   }
+  const mapped = grist.mapColumnNames(record, {mappings});
+  if (mapped.Link) {
+    image.src = mapped.Link;
+  } else {
+    image.removeAttribute('src');
+  }
+  title.textContent = mapped.Title;
 });
 </script>
 ```
@@ -272,16 +275,19 @@ grist.ready({columns: [
     name: "Link", // What field we will read.
     title: "Image link", // Friendly field name.
     optional: false, // Is this an optional field.
-    type: "Text" // What type of column we expect.
-    description: "Some text" // Description of a field.
+    type: "Text", // What type of column we expect.
+    description: "Some text", // Description of a field.
     allowMultiple: false // Allows multiple column assignment.
   }
 ]});
 ```
 
-The `optional` setting is important for correct operation of the `mapColumnNames` helper.
-This helper will return a mapped record only when all required (not optional) columns are
-picked.
+Grist marks each column as required in the configuration panel by default.
+Set `optional: true` for a column the widget can work without.
+
+Check `mappings` to distinguish an unassigned column from an empty cell.
+With a partial mapping, `mapColumnNames` leaves out the fields you haven't
+mapped. Without a mapping, it returns the original record.
 
 By default Grist will allow the user to pick any type of column. To allow only a column of
 a specific type, you need to set a `type` property. Here are all valid types:
