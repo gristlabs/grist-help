@@ -7,7 +7,7 @@ title: Synced tables
 You can keep read-only copies of tables from other Grist documents in your current document by creating a **sync**.
 These synced tables are automatically updated whenever the source document's tables change.
 This is useful for keeping one shared list – such as clients, products, or staff – in a single document,
-and using it from many others.
+and using it for many others.
 
 Synced tables are managed entirely by Grist. You cannot edit their data, add or
 remove columns, or delete the table. You can still show the data in
@@ -50,15 +50,19 @@ Updates to synced tables happen on their own whenever the source document change
 
 Before a source document's table can be used for syncing, an editor of the source document with permission to
 [modify its structure](access-rules.md) must allow it.
-To allow syncing, open the [Raw data](raw-data.md) page, click the three-dot menu next to the table, and select
-'Allow syncing…'.
+To allow syncing, open the [Raw data](raw-data.md) page, click the 'Cross-document tables' button', and select
+'Allow syncing a table…'.
+
+*![synced-tables-allow-syncing](images/synced-tables/synced-tables-allow-syncing.png)*
+
+Select which table(s) should be allowed then click the green button to save.
+
+*![synced-tables-allow-syncing](images/synced-tables/synced-tables-select-tables.png)*
 
 !!! warning
     Allowing syncing enables people with 'Viewer' access to that document to create synced copies of
     that table in their own documents. These people will be able to share that copy (and all future updates) 
     with others.
-
-*![synced-tables-allow-syncing](images/synced-tables/synced-tables-allow-syncing.png)*
 
 Anyone who can view the source document can then sync the table into their own documents. The table
 is marked 'Allowed' on the Raw data page. A table that others can sync:
@@ -72,16 +76,20 @@ Due to the formula restrictions, you cannot sync from a [summary table](summary-
 
 ### Disabling syncing
 
-To disable syncing from a table, a user with permission to [modify the document's structure](access-rules.md) can select
-'Disable syncing…' from the same menu. Documents that sync from that table stop getting updates from it, but keep the
-rows they already have.
+To disable syncing from a table, a user with permission to [modify the document's structure](access-rules.md) can select 'Disable syncing…' from the three-dot menu to the right of the document. Documents that sync from that table stop getting updates from it, but keep the rows they already have.
+
+*![synced-tables-allow-syncing](images/synced-tables/synced-tables-disable-syncing.png)*
 
 ## Adding syncs to your document
 
 To set up a new sync, you must be an owner of your current document. You will need unrestricted read access to the
 source tables, and those tables must [allow syncing](#allowing-syncing-from-a-table).
 
-Open the Raw data page and click 'Sync tables…' above the list of tables. Then:
+Open the Raw data page and click 'Cross-document tables' above the list of tables. Select 'Sync tables...' from the dropdown.
+
+*![synced-tables-allow-syncing](images/synced-tables/synced-tables-sync-tables.png)*
+
+Then:
 
 1. Select the site, workspace, and document to sync from, and click 'Continue'.
 2. Check the tables you want. Only tables that allow syncing are listed, with their row
@@ -94,7 +102,7 @@ Open the Raw data page and click 'Sync tables…' above the list of tables. Then
 <span class="screenshot-large">*![synced-tables-select-tables](images/synced-tables/synced-tables-select-tables.png)*</span>
 {: .screenshot-half }
 
-This will prepare the first sync, and the new tables will appear in your current document after a short delay. 
+This will prepare the first sync, and the new tables will appear in your current document. 
 For larger tables, this may take some additional time.
 
 ## Checking the status of your synced tables
@@ -118,7 +126,7 @@ page. The tables keep their rows and stay read-only. A sync stops when:
 
 ### Manually triggering a stopped sync
 
-Once the cause is fixed – for example, access is restored – you can select 'Sync tables…' and 
+Once the cause is fixed – for example, access is restored – you can select 'Cross-document tables' and 
 'Sync all now' on the 'Raw data' page. This will cause all synced tables to try to update 
 from the source document. Alternatively, you can wait for the next source document change.
 
