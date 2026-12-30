@@ -11,6 +11,9 @@ To receive the newsletter, [sign up for Grist](https://docs.getgrist.com/signup)
 
 ----
 
+[December 2026](newsletters/2026-12.md) •
+2026 year in review, easier table syncing and Grist at FOSDEM.
+
 [November 2026](newsletters/2026-11.md) •
 EU cloud early access, synced tables and Paris meetup.
 
